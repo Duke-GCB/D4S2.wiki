@@ -43,7 +43,7 @@ SUBJECT:{{ project_name }}
 Thanks for accepting project ...
 ...
 ```
-
+To customize your email templates change this document and return it. Then we will update the software configuration to use these email templates for your user. 
 
 ## Example 'delivery' email template
 When a delivery is created the recipient will receive an email. This email allows the recipient to accept  delivery of the project. The **delivery** email template is used to generate this email. This email template must include the `accept_url` URL to allow the recipient to accept delivery.
@@ -125,6 +125,8 @@ Regards,
 John Smith
 ```
 
+## CC and Reply-to Email Addresses
+There are also options to set a `CC` email address and a `Reply-to` email address for emails sent with data delivery. The `CC` email address will receive a copy of emails sent by data delivery for your account. The `Reply-to` email address determines who will receive any replies sent in response to a data delivery email.
 
 
 
