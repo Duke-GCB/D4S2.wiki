@@ -2,7 +2,7 @@ The [datadelivery.genome.duke.edu](https://datadelivery.genome.duke.edu/) websit
 
 Please contact gcb-help@duke.edu so we can work with you to setup your email templates.
 
-## Delivery Emails
+## Delivery Email Types
 - `delivery` - Sent to the delivery recipient when a delivery is created
 - `accepted_recipient` - Sent to the delivery recipient after a delivery is accepted
 - `accepted` - Sent to the sender when a delivery is accepted
