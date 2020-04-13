@@ -34,6 +34,31 @@ Upon accepting the delivery, you will receive instructions on how to download th
 
 Regards,
 {{ sender_name }}
+```
+So if your name is "John Smith" and you deliver a project named "MouseRNA" to user "Paul Hammer" specifying the message "Here is the data you requested." the following will be generated.
 
+The email subject line will be:
+```
+Accept delivery of MouseRNA
+```
+The email body will be:
+```
+Paul Hammer,
+
+Your order has been completed. Your data has been uploaded to project "MouseRNA". Please visit the link below to accept this project delivery:
+
+Accept project "MouseRNA": https://datadelivery.genome.duke.edu/ownership/?transfer_id=...
+
+Upon accepting the delivery, you will receive instructions on how to download the data.
+
+Here is the data you requested.
+
+Regards,
+John Smith
 ```
 
+project_name
+recipient_name
+accept_url
+user_message
+sender_name
