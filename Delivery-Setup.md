@@ -18,6 +18,7 @@ Email templates consist of a `subject` and a `body`. Both `subject` and `body` s
 
 ## 'delivery' email template
 When a delivery is created the recipient will receive an email. This email allows the recipient to accept  delivery of the project. The **delivery** email template is used to generate this email. This email template must include the `accept_url` URL to allow the recipient to accept delivery.
+
 Example **delivery** email template:
 ```
 NAME:delivery
