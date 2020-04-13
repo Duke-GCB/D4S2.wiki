@@ -27,6 +27,24 @@ Email templates consist of a `subject` and a `body`. Both `subject` and `body` s
 | `message` | Reason given by recipient if delivery was declined (**declined** email template only) |
 | `user_message` | Additional information supplied by the sender when creating a delivery (**delivery** email template only) |
 
+## Email templates text file
+Once you contact gcb-help@duke.edu we will email you a text file that contains email templates.
+This file consists of a list of email templates. Before each email template will be a `NAME` line that specifies [when the template will be used](#delivery-emails). After the `NAME` line will be a `SUBJECT` line that specifies the text to use for the subject of the email. After the `SUBJECT` line will be the contents of the email template.
+
+Example:
+```
+NAME:delivery
+SUBJECT:Delivery of {{ project_name }}
+Please accept delivery ...
+...
+
+NAME:accepted_recipient
+SUBJECT:{{ project_name }}
+Thanks for accepting project ...
+...
+```
+
+
 ## Example 'delivery' email template
 When a delivery is created the recipient will receive an email. This email allows the recipient to accept  delivery of the project. The **delivery** email template is used to generate this email. This email template must include the `accept_url` URL to allow the recipient to accept delivery.
 
