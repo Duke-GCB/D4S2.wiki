@@ -18,7 +18,7 @@ Email templates consist of a `subject` and a `body`. Both `subject` and `body` s
 | `message` | Reason given by recipient if delivery was declined
 | `user_message` | Additional information supplied by the sender when creating the share or delivery (see below) |
 
-## 'delivery' email template
+## Example 'delivery' email template
 When a delivery is created the recipient will receive an email. This email allows the recipient to accept  delivery of the project. The **delivery** email template is used to generate this email. This email template must include the `accept_url` URL to allow the recipient to accept delivery.
 
 Example **delivery** email template:
@@ -62,7 +62,7 @@ Regards,
 John Smith
 ```
 
-## 'accepted_recipient' email template
+## Example 'accepted_recipient' email template
 When a recipient accepts delivery they will receive an email with a copy of the link to the DukeDS project.
 This email may contain instructions on how to download the data.
 
