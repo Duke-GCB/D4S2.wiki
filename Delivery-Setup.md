@@ -39,7 +39,7 @@ Upon accepting the delivery, you will receive instructions on how to download th
 Regards,
 {{ sender_name }}
 ```
-So if your name is "John Smith" and you deliver a project named "MouseRNA" to user "Paul Hammer" specifying the message "This is the data created for order 123." the following will be generated.
+So if your name is "John Smith" and you deliver a project named "MouseRNA" to user "Paul Hammer" specifying the message "This is the data created for order 123." the following email will be sent to "Paul Hammer".
 
 The email subject line will be:
 ```
@@ -79,3 +79,25 @@ You can download your data using the ddsclient command line tool...
 Regards,
 {{ sender_name }}
 ```
+So if your name is "John Smith" and you delivered a project named "MouseRNA" to user "Paul Hammer". Once "Paul Hammer" accepts the project he will receive the following email.
+
+The email subject line will be:
+```
+MouseRNA
+```
+
+The email body will be:
+```
+Paul Hammer,
+
+You have accepted delivery of project MouseRNA.
+You may access it via the following link: https://dataservice.duke.edu/#/project/...
+You can download your data using the ddsclient command line tool...
+
+Regards,
+John Smith
+```
+
+
+
+
