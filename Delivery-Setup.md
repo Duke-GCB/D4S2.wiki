@@ -24,7 +24,7 @@ When a delivery is created the recipient will receive an email. This email allow
 Example **delivery** email template:
 ```
 NAME:delivery
-SUBJECT:Accept delivery of {{ project_name }}
+SUBJECT:Delivery of {{ project_name }}
 {{ recipient_name }},
 
 Your order has been completed. Your data has been uploaded to project "{{ project_name }}".
@@ -39,11 +39,11 @@ Upon accepting the delivery, you will receive instructions on how to download th
 Regards,
 {{ sender_name }}
 ```
-So if your name is "John Smith" and you deliver a project named "MouseRNA" to user "Paul Hammer" specifying the message "Here is the data you requested." the following will be generated.
+So if your name is "John Smith" and you deliver a project named "MouseRNA" to user "Paul Hammer" specifying the message "This is the data created for order 123." the following will be generated.
 
 The email subject line will be:
 ```
-Accept delivery of MouseRNA
+Delivery of MouseRNA
 ```
 The email body will be:
 ```
@@ -56,8 +56,26 @@ Accept project "MouseRNA": https://datadelivery.genome.duke.edu/ownership/?trans
 
 Upon accepting the delivery, you will receive instructions on how to download the data.
 
-Here is the data you requested.
+This is the data created for order 123.
 
 Regards,
 John Smith
+```
+
+## 'accepted_recipient' email template
+When a recipient accepts delivery they will receive an email with a copy of the link to the DukeDS project.
+This email may contain instructions on how to download the data.
+
+Example **accepted_recipient** email template:
+```
+NAME:accepted_recipient
+SUBJECT:{{ project_name }}
+{{ recipient_name }},
+
+You have accepted delivery of project {{ project_name }}.
+You may access it via the following link: {{ project_url }}.
+You can download your data using the ddsclient command line tool...
+
+Regards,
+{{ sender_name }}
 ```
