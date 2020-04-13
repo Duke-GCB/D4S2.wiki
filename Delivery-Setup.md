@@ -58,9 +58,3 @@ Here is the data you requested.
 Regards,
 John Smith
 ```
-
-project_name
-recipient_name
-accept_url
-user_message
-sender_name
