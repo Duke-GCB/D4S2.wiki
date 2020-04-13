@@ -24,7 +24,8 @@ NAME:delivery
 SUBJECT:Accept delivery of {{ project_name }}
 {{ recipient_name }},
 
-Your order has been completed. Your data has been uploaded to project "{{ project_name }}". Please visit the link below to accept this project delivery:
+Your order has been completed. Your data has been uploaded to project "{{ project_name }}".
+Please visit the link below to accept this project delivery:
 
 Accept project "{{ project_name }}": {{ accept_url }}
 
@@ -45,7 +46,8 @@ The email body will be:
 ```
 Paul Hammer,
 
-Your order has been completed. Your data has been uploaded to project "MouseRNA". Please visit the link below to accept this project delivery:
+Your order has been completed. Your data has been uploaded to project "MouseRNA". 
+Please visit the link below to accept this project delivery:
 
 Accept project "MouseRNA": https://datadelivery.genome.duke.edu/ownership/?transfer_id=...
 
