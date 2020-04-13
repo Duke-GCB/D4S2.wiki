@@ -17,15 +17,15 @@ Email templates consist of a `subject` and a `body`. Both `subject` and `body` s
 | Variable Name | Description |
 | ------------- | ------------|
 | `project_name` | Name of the project in Duke Data Service |
-| `recipient_name` | Full name of the user receiving the share or delivery | 
-| `recipient_email` | Email address of the user receiving the share or delivery |
-| `sender_email` | Email address of the user sending the share or delivery |
-| `sender_name` | Full name of the user sending the share or delivery |
+| `recipient_name` | Full name of the user receiving the delivery | 
+| `recipient_email` | Email address of the user receiving the delivery |
+| `sender_email` | Email address of the user sending the delivery |
+| `sender_name` | Full name of the user sending the delivery |
 | `project_url` | URL of the project in Duke Data Service Web Portal |
-| `accept_url` | URL where recipient can accept or decline project transfer (**delivery** email template only)
-| `process_type` | State of the delivery (e.g. "accept" or "decline")
-| `message` | Reason given by recipient if delivery was declined
-| `user_message` | Additional information supplied by the sender when creating the share or delivery (see below) |
+| `accept_url` | URL where recipient can accept or decline delivery (**delivery** email template only) |
+| `process_type` | State of the delivery (e.g. "accept" or "decline") |
+| `message` | Reason given by recipient if delivery was declined (**declined** email template only) |
+| `user_message` | Additional information supplied by the sender when creating a delivery (**delivery** email template only) |
 
 ## Example 'delivery' email template
 When a delivery is created the recipient will receive an email. This email allows the recipient to accept  delivery of the project. The **delivery** email template is used to generate this email. This email template must include the `accept_url` URL to allow the recipient to accept delivery.
