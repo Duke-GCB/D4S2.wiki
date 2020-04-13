@@ -3,13 +3,15 @@ The [datadelivery.genome.duke.edu](https://datadelivery.genome.duke.edu/) websit
 Please contact gcb-help@duke.edu so we can work with you to setup your delivery email templates.
 
 ## Delivery Emails
-The following is a list of email template types and when they are used.
-- `delivery` - Sent to the delivery recipient when a delivery is created
-- `accepted_recipient` - Sent to the delivery recipient after a delivery is accepted
-- `accepted` - Sent to the sender when a delivery is accepted
-- `share_file_downloader` - Sent to users who will receive download permissions when a delivery is accepted.
-- `declined` - Sent to the sender when a delivery is declined
-- `delivery_canceled` - Sent to the recipient when the sender cancels a delivery
+The following is a list of email template names and when they are used.
+| Email Template Name | Use |
+| ------------- | ------------|
+| `delivery` | Sent to the delivery recipient when a delivery is created
+| `accepted_recipient` | Sent to the delivery recipient after a delivery is accepted
+| `accepted` | Sent to the sender when a delivery is accepted
+| `share_file_downloader` | Sent to users who will receive download permissions when a delivery is accepted.
+| `declined` | Sent to the sender when a delivery is declined
+| `delivery_canceled` | Sent to the recipient when the sender cancels a delivery
 
 ## Email template variables
 Email templates consist of a `subject` and a `body`. Both `subject` and `body` support including variables which will include dynamic content. A user can include the name of the project being delivered in the subject of an email. These variables will be surrounded by double curly brackets(braces). For example to include the project's name in a use would use `{{ project_name }}`. This text will be replaced with the actual project name before the email is sent.
