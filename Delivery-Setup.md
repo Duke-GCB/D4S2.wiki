@@ -126,7 +126,8 @@ John Smith
 ```
 
 ## CC and Reply-to Email Addresses
-There are also options to set a `CC` email address and a `Reply-to` email address for emails sent with data delivery. The `CC` email address will receive a copy of emails sent by data delivery for your account. The `Reply-to` email address determines who will receive any replies sent in response to a data delivery email.
+There are also options to set a `CC` email address and a `Reply-to` email address for emails sent with data delivery. The `CC` email address will receive a copy of emails sent. The `Reply-to` email address determines who will receive any replies sent in response to a data delivery email. These settings are specific to the email templates associated with your NetID. To change these values email gcb-help@duke.edu.
+
 
 
 
