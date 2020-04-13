@@ -16,8 +16,24 @@ Email templates consist of a `subject` and a `body`. Both `subject` and `body` s
 | `message` | Reason given by recipient if delivery was declined (**delivery status only**)
 | `user_message` | Additional information supplied by the sender when creating the share or delivery (see below) |
 
-
-
 ## 'delivery' email template
-When a delivery is created the recipient will receive an email that allows the recipient to accept the delivery.
-This email template must include the URL to accept the delivery.
+When a delivery is created the recipient will receive an email. This email allows the recipient to accept  delivery of the project. The **delivery** email template is used to generate this email. This email template must include the `accept_url` URL to allow the recipient to accept delivery.
+Example **delivery** email template:
+```
+NAME:delivery
+SUBJECT:Accept delivery of {{ project_name }}
+{{ recipient_name }},
+
+Your order has been completed. Your data has been uploaded to project "{{ project_name }}". Please visit the link below to accept this project delivery:
+
+Accept project "{{ project_name }}": {{ accept_url }}
+
+Upon accepting the delivery, you will receive instructions on how to download the data.
+
+{% if user_message %}{{ user_message }}{% endif %}
+
+Regards,
+{{ sender_name }}
+
+```
+
