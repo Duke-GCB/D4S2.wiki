@@ -11,9 +11,9 @@ Email templates consist of a `subject` and a `body`. Both `subject` and `body` s
 | `sender_email` | Email address of the user sending the share or delivery |
 | `sender_name` | Full name of the user sending the share or delivery |
 | `project_url` | URL of the project in Duke Data Service Web Portal |
-| `accept_url` | URL where recipient can accept or decline project transfer (**delivery only**)
-| `process_type` | State of the delivery (e.g. "accept" or "decline", **delivery status only**)
-| `message` | Reason given by recipient if delivery was declined (**delivery status only**)
+| `accept_url` | URL where recipient can accept or decline project transfer (**delivery** email template only)
+| `process_type` | State of the delivery (e.g. "accept" or "decline")
+| `message` | Reason given by recipient if delivery was declined
 | `user_message` | Additional information supplied by the sender when creating the share or delivery (see below) |
 
 ## 'delivery' email template
