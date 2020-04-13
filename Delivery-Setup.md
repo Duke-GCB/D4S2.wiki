@@ -1,12 +1,13 @@
-The [datadelivery.genome.duke.edu](https://datadelivery.genome.duke.edu/) website allows users to deliver DukeDS projects to other users. Deliveries can be created using either the [datadelivery.genome.duke.edu](https://datadelivery.genome.duke.edu/) website or the [ddsclient](https://github.com/Duke-GCB/DukeDSClient) command line tool. To facilitate delivery emails are sent to the users involved. These emails use templates to generate the content of the emails. 
+The [datadelivery.genome.duke.edu](https://datadelivery.genome.duke.edu/) website allows users to deliver DukeDS projects to other users. Deliveries can be created using either the [datadelivery.genome.duke.edu](https://datadelivery.genome.duke.edu/) website or the [ddsclient](https://github.com/Duke-GCB/DukeDSClient) command line tool. Emails are sent to the users involved in delivery. The contents of these emails are generated using templates. 
 
-Please contact gcb-help@duke.edu so we can work with you to setup your email templates.
+Please contact gcb-help@duke.edu so we can work with you to setup your delivery email templates.
 
-## Delivery Email Types
+## Delivery Emails
+The following is a list of email template types and when they are used.
 - `delivery` - Sent to the delivery recipient when a delivery is created
 - `accepted_recipient` - Sent to the delivery recipient after a delivery is accepted
 - `accepted` - Sent to the sender when a delivery is accepted
-- `share_file_downloader`  - Sent to users who receive download permissions when a delivery is accepted.
+- `share_file_downloader` - Sent to users who will receive download permissions when a delivery is accepted.
 - `declined` - Sent to the sender when a delivery is declined
 - `delivery_canceled` - Sent to the recipient when the sender cancels a delivery
 
